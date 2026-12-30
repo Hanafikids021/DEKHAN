@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-labelledby="title description">
+  <title id="title">Hobi Berbeda, Tetap Berteman</title>
+  <desc id="description">Animasi pendek tentang Andi, Rina, Dika, dan Budi yang belajar menghargai hobi satu sama lain.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", Arial, sans-serif; }
+    .scene { opacity: 0; animation: show 36s linear infinite; }
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 7.2s; }
+    .s3 { animation-delay: 14.4s; }
+    .s4 { animation-delay: 21.6s; }
+    .s5 { animation-delay: 28.8s; }
+    @keyframes show {
+      0%, 19.9% { opacity: 1; }
+      20%, 100% { opacity: 0; }
+    }
+    .bob { animation: bob 1.8s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center bottom; }
+    .bounce { animation: bounce .7s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    @keyframes bob { to { transform: translateY(-7px); } }
+    @keyframes bounce { to { transform: translateY(-15px) rotate(12deg); } }
+    .caption { fill: #18243a; font-size: 23px; font-weight: 500; }
+    .name { fill: #24324c; font-size: 16px; font-weight: 700; text-anchor: middle; }
+    .heading { fill: #19304b; font-size: 35px; font-weight: 800; text-anchor: middle; }
+    .small { fill: #53647b; font-size: 17px; text-anchor: middle; }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9e8ff"/>
+      <stop offset="1" stop-color="#eef9ff"/>
+    </linearGradient>
+    <linearGradient id="ending" x2="0" y2="1">
+      <stop stop-color="#ffe7a3"/>
+      <stop offset="1" stop-color="#fff5d8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#283650" flood-opacity=".14"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="1280" fill="#fffaf0"/>
+  <rect x="34" y="34" width="652" height="1212" rx="38" fill="#ffffff"/>
+  <text x="360" y="91" class="heading" font-size="29">HOBI BERBEDA, TETAP BERTEMAN</text>
+  <text x="360" y="123" class="small">Cerita kecil tentang menghargai pilihan teman</text>
+
+  <g class="scene s1">
+    <rect x="55" y="155" width="610" height="660" rx="30" fill="url(#sky)"/>
+    <circle cx="590" cy="227" r="44" fill="#ffd46a"/>
+    <path d="M56 667 Q190 620 330 665 T665 657 V815 H56Z" fill="#9ad58e"/>
+    <path d="M56 720 Q225 680 390 720 T665 705 V815 H56Z" fill="#80c87b"/>
+    <g class="bob" transform="translate(0 4)">
+      <circle cx="150" cy="420" r="41" fill="#b8794f"/>
+      <path d="M111 414 Q112 371 150 373 Q190 376 190 420 Q178 397 150 400 Q128 398 111 414" fill="#26324a"/>
+      <circle cx="137" cy="424" r="3.5" fill="#172337"/><circle cx="164" cy="424" r="3.5" fill="#172337"/>
+      <path d="M140 442 Q150 450 160 441" fill="none" stroke="#743e39" stroke-width="3" stroke-linecap="round"/>
+      <rect x="116" y="463" width="68" height="102" rx="25" fill="#4689ed"/>
+      <path d="M118 487 L91 536 M181 487 L203 521" stroke="#b8794f" stroke-width="13" stroke-linecap="round"/>
+      <path d="M132 558 L126 628 M168 558 L175 628" stroke="#33466a" stroke-width="17" stroke-linecap="round"/>
+      <text x="150" y="657" class="name">ANDI</text>
+      <circle class="bounce" cx="215" cy="604" r="24" fill="#fff" stroke="#26324a" stroke-width="3"/>
+      <path d="M200 589 L229 619 M230 589 L200 619 M191 604 H239 M215 580 V628" stroke="#26324a" stroke-width="3"/>
+    </g>
+    <g class="bob" style="animation-delay:.3s">
+      <circle cx="300" cy="420" r="40" fill="#d99d72"/>
+      <path d="M261 414 Q263 374 300 376 Q337 377 339 416 Q320 399 301 401 Q277 399 261 414" fill="#4a2e36"/>
+      <circle cx="287" cy="424" r="3.5" fill="#172337"/><circle cx="313" cy="424" r="3.5" fill="#172337"/>
+      <path d="M290 442 Q300 449 310 442" fill="none" stroke="#743e39" stroke-width="3" stroke-linecap="round"/>
+      <rect x="266" y="463" width="68" height="102" rx="25" fill="#f17496"/>
+      <path d="M268 488 L245 526 M332 488 L354 526" stroke="#d99d72" stroke-width="13" stroke-linecap="round"/>
+      <path d="M282 558 L277 628 M318 558 L324 628" stroke="#59617d" stroke-width="17" stroke-linecap="round"/>
+      <text x="300" y="657" class="name">RINA</text>
+      <g transform="rotate(-8 359 557)"><rect x="344" y="529" width="38" height="53" rx="3" fill="#fff" stroke="#cf5979" stroke-width="3"/><path d="M351 542 H374 M351 551 H374 M351 560 H368" stroke="#e9a1b5" stroke-width="2"/><path d="M357 526 L380 506" stroke="#bd773f" stroke-width="4" stroke-linecap="round"/></g>
+    </g>
+    <g class="bob" style="animation-delay:.55s">
+      <circle cx="450" cy="420" r="40" fill="#c98d67"/>
+      <path d="M410 414 Q413 377 450 376 Q488 379 490 414 Q470 399 451 401 Q427 398 410 414" fill="#342b39"/>
+      <circle cx="437" cy="424" r="3.5" fill="#172337"/><circle cx="463" cy="424" r="3.5" fill="#172337"/>
+      <path d="M440 442 Q450 449 460 442" fill="none" stroke="#743e39" stroke-width="3" stroke-linecap="round"/>
+      <rect x="416" y="463" width="68" height="102" rx="25" fill="#55bd91"/>
+      <path d="M418 488 L398 525 M482 488 L503 523" stroke="#c98d67" stroke-width="13" stroke-linecap="round"/>
+      <path d="M432 558 L427 628 M468 558 L474 628" stroke="#435a68" stroke-width="17" stroke-linecap="round"/>
+      <text x="450" y="657" class="name">DIKA</text>
+      <g transform="rotate(-10 502 544)"><path d="M493 528 C479 526 479 545 489 551 C475 564 490 577 502 565 C514 577 529 564 516 551 C528 541 518 526 506 530 L502 539Z" fill="#d49347" stroke="#795332" stroke-width="3"/><path d="M502 540 L525 512" stroke="#795332" stroke-width="7" stroke-linecap="round"/><path d="M509 531 L524 543" stroke="#fff1d2" stroke-width="2"/></g>
+    </g>
+    <g class="bob" style="animation-delay:.2s">
+      <circle cx="590" cy="420" r="40" fill="#a96e50"/>
+      <path d="M551 414 Q552 377 590 376 Q628 379 630 416 Q611 399 591 401 Q568 398 551 414" fill="#252c43"/>
+      <circle cx="577" cy="424" r="3.5" fill="#172337"/><circle cx="603" cy="424" r="3.5" fill="#172337"/>
+      <path d="M580 442 Q590 449 600 442" fill="none" stroke="#743e39" stroke-width="3" stroke-linecap="round"/>
+      <rect x="556" y="463" width="68" height="102" rx="25" fill="#a37be5"/>
+      <path d="M558 488 L540 525 M622 488 L640 525" stroke="#a96e50" stroke-width="13" stroke-linecap="round"/>
+      <path d="M572 558 L567 628 M608 558 L613 628" stroke="#42506b" stroke-width="17" stroke-linecap="round"/>
+      <text x="590" y="657" class="name">BUDI</text>
+      <rect x="615" y="527" width="28" height="49" rx="5" fill="#202c43" stroke="#fff" stroke-width="3"/>
+      <rect x="619" y="533" width="20" height="34" rx="2" fill="#8bd8ef"/>
+    </g>
+    <rect x="82" y="710" width="556" height="68" rx="22" fill="#fff" opacity=".92"/>
+    <text x="360" y="752" class="caption" text-anchor="middle">Empat teman, empat hobi yang berbeda.</text>
+    <rect x="78" y="851" width="564" height="302" rx="28" fill="#fff" filter="url(#shadow)"/>
+    <text x="112" y="909" class="caption">
+      <tspan x="112">Andi bermain bola. Rina menggambar.</tspan>
+      <tspan x="112" dy="39">Dika memainkan gitar kecil, sementara</tspan>
+      <tspan x="112" dy="39">Budi asyik dengan game di ponselnya.</tspan>
+      <tspan x="112" dy="55" font-weight="700" fill="#477ed6">Masing-masing menikmati waktunya.</tspan>
+    </text>
+  </g>
+
+  <g class="scene s2">
+    <rect x="55" y="155" width="610" height="660" rx="30" fill="#d9efff"/>
+    <circle cx="586" cy="220" r="39" fill="#ffd46a"/>
+    <path d="M55 676 Q200 625 340 670 T665 658 V815 H55Z" fill="#99d58e"/>
+    <g transform="translate(0 18)">
+      <circle cx="176" cy="410" r="47" fill="#b8794f"/><path d="M130 406 Q133 358 177 362 Q218 366 223 408 Q198 384 177 388 Q149 386 130 406" fill="#26324a"/>
+      <circle cx="161" cy="411" r="4" fill="#18243a"/><circle cx="190" cy="411" r="4" fill="#18243a"/>
+      <path d="M162 431 Q176 423 190 431" fill="none" stroke="#743e39" stroke-width="4"/>
+      <rect x="134" y="462" width="84" height="125" rx="29" fill="#4689ed"/>
+      <path d="M140 488 L105 531 M211 488 L239 524" stroke="#b8794f" stroke-width="16" stroke-linecap="round"/>
+      <path d="M155 579 L150 648 M197 579 L204 648" stroke="#33466a" stroke-width="19" stroke-linecap="round"/>
+      <text x="177" y="679" class="name">ANDI</text>
+      <circle class="bounce" cx="259" cy="606" r="27" fill="#fff" stroke="#26324a" stroke-width="3"/>
+      <path d="M243 590 L275 622 M275 590 L243 622 M232 606 H286 M259 579 V633" stroke="#26324a" stroke-width="3"/>
+      <circle cx="491" cy="410" r="47" fill="#d99d72"/><path d="M445 406 Q448 361 491 362 Q535 365 538 408 Q516 385 492 388 Q466 386 445 406" fill="#4a2e36"/>
+      <circle cx="476" cy="411" r="4" fill="#18243a"/><circle cx="505" cy="411" r="4" fill="#18243a"/>
+      <path d="M477 434 Q491 443 505 434" fill="none" stroke="#743e39" stroke-width="4"/>
+      <rect x="449" y="462" width="84" height="125" rx="29" fill="#f17496"/>
+      <path d="M454 488 L421 529 M528 488 L557 524" stroke="#d99d72" stroke-width="16" stroke-linecap="round"/>
+      <path d="M470 579 L465 648 M511 579 L518 648" stroke="#59617d" stroke-width="19" stroke-linecap="round"/>
+      <text x="491" y="679" class="name">RINA</text>
+      <g transform="rotate(-10 574 563)"><rect x="555" y="529" width="43" height="62" rx="3" fill="#fff" stroke="#cf5979" stroke-width="3"/><path d="M562 543 H590 M562 553 H590 M562 563 H584" stroke="#e9a1b5" stroke-width="2"/><path d="M570 527 L601 500" stroke="#bd773f" stroke-width="5" stroke-linecap="round"/></g>
+    </g>
+    <path d="M195 293 Q276 239 364 290 L352 365 Q271 377 206 349Z" fill="#fff" stroke="#91b9d1" stroke-width="3" filter="url(#shadow)"/>
+    <text x="278" y="312" text-anchor="middle" fill="#22364d" font-size="18" font-weight="700"><tspan x="278">“Daripada menggambar terus,</tspan><tspan x="278" dy="25">mending main bola! Lebih seru!”</tspan></text>
+    <path d="M380 395 Q447 350 537 391 L530 453 Q447 465 388 439Z" fill="#fff" stroke="#d8a1b1" stroke-width="3" filter="url(#shadow)"/>
+    <text x="460" y="415" text-anchor="middle" fill="#22364d" font-size="18" font-weight="700"><tspan x="460">“Memangnya semua orang</tspan><tspan x="460" dy="25">harus suka sepak bola?”</tspan></text>
+    <rect x="78" y="851" width="564" height="302" rx="28" fill="#fff" filter="url(#shadow)"/>
+    <text x="112" y="916" class="caption">
+      <tspan x="112" font-weight="700" fill="#477ed6">Andi:</tspan><tspan> “Daripada menggambar terus,</tspan>
+      <tspan x="112" dy="37">mending main bola! Lebih seru!”</tspan>
+      <tspan x="112" dy="55" font-weight="700" fill="#d9577b">Rina:</tspan><tspan> “Memangnya semua orang harus</tspan>
+      <tspan x="112" dy="37">suka sepak bola?”</tspan>
+    </text>
+  </g>
+
+  <g class="scene s3">
+    <rect x="55" y="155" width="610" height="660" rx="30" fill="#dff5e7"/>
+    <path d="M55 676 Q200 625 340 670 T665 658 V815 H55Z" fill="#9ad58e"/>
+    <circle cx="587" cy="226" r="43" fill="#ffd46a"/>
+    <g transform="translate(0 12)">
+      <circle cx="210" cy="413" r="48" fill="#a96e50"/><path d="M163 408 Q166 360 210 365 Q251 367 257 409 Q234 386 211 389 Q183 386 163 408" fill="#252c43"/>
+      <circle cx="195" cy="413" r="4" fill="#18243a"/><circle cx="224" cy="413" r="4" fill="#18243a"/><path d="M196 435 Q210 429 224 435" fill="none" stroke="#743e39" stroke-width="4"/>
+      <rect x="168" y="465" width="84" height="122" rx="29" fill="#a37be5"/>
+      <path d="M174 489 L143 531 M246 489 L275 530" stroke="#a96e50" stroke-width="16" stroke-linecap="round"/>
+      <path d="M189 579 L184 648 M231 579 L238 648" stroke="#42506b" stroke-width="19" stroke-linecap="round"/>
+      <text x="210" y="679" class="name">BUDI</text>
+      <rect x="274" y="515" width="43" height="70" rx="7" fill="#202c43" stroke="#fff" stroke-width="4"/>
+      <rect x="280" y="522" width="31" height="51" rx="3" fill="#8bd8ef"/>
+      <circle cx="511" cy="413" r="48" fill="#c98d67"/><path d="M464 408 Q467 365 510 365 Q552 368 559 408 Q536 386 511 389 Q483 387 464 408" fill="#342b39"/>
+      <circle cx="496" cy="413" r="4" fill="#18243a"/><circle cx="525" cy="413" r="4" fill="#18243a"/><path d="M497 435 Q511 429 525 435" fill="none" stroke="#743e39" stroke-width="4"/>
+      <rect x="469" y="465" width="84" height="122" rx="29" fill="#55bd91"/>
+      <path d="M475 489 L445 530 M547 489 L577 530" stroke="#c98d67" stroke-width="16" stroke-linecap="round"/>
+      <path d="M490 579 L485 648 M532 579 L539 648" stroke="#435a68" stroke-width="19" stroke-linecap="round"/>
+      <text x="511" y="679" class="name">DIKA</text>
+      <g transform="rotate(-10 592 551)"><path d="M583 534 C569 532 569 551 579 557 C565 570 580 583 592 571 C604 583 619 570 606 557 C618 547 608 532 596 536 L592 545Z" fill="#d49347" stroke="#795332" stroke-width="3"/><path d="M592 545 L615 515" stroke="#795332" stroke-width="7" stroke-linecap="round"/><path d="M599 536 L614 548" stroke="#fff1d2" stroke-width="2"/></g>
+    </g>
+    <path d="M152 280 Q258 229 365 280 L352 354 Q259 365 164 340Z" fill="#fff" stroke="#bca9df" stroke-width="3" filter="url(#shadow)"/>
+    <text x="258" y="300" text-anchor="middle" fill="#22364d" font-size="18" font-weight="700"><tspan x="258">“Hobi paling keren</tspan><tspan x="258" dy="25">tetap gaming!”</tspan></text>
+    <path d="M385 283 Q493 236 584 284 L570 361 Q480 373 393 343Z" fill="#fff" stroke="#9ccbb2" stroke-width="3" filter="url(#shadow)"/>
+    <text x="486" y="303" text-anchor="middle" fill="#22364d" font-size="18" font-weight="700"><tspan x="486">“Hobi paling asyik</tspan><tspan x="486" dy="25">itu musik!”</tspan></text>
+    <rect x="78" y="851" width="564" height="302" rx="28" fill="#fff" filter="url(#shadow)"/>
+    <text x="112" y="916" class="caption">
+      <tspan x="112" font-weight="700" fill="#8560c4">Budi:</tspan><tspan> “Kalau aku sih, hobi paling</tspan>
+      <tspan x="112" dy="37">keren tetap gaming!”</tspan>
+      <tspan x="112" dy="55" font-weight="700" fill="#369b70">Dika:</tspan><tspan> “Kalian semua berisik. Hobi</tspan>
+      <tspan x="112" dy="37">paling asyik itu musik!”</tspan>
+      <tspan x="112" dy="47" font-size="19" fill="#61728b">Mereka mulai saling membanggakan hobinya.</tspan>
+    </text>
+  </g>
+
+  <g class="scene s4">
+    <rect x="55" y="155" width="610" height="660" rx="30" fill="#fff0d3"/>
+    <circle cx="585" cy="221" r="42" fill="#ffd46a"/>
+    <path d="M55 680 Q200 625 340 670 T665 658 V815 H55Z" fill="#abd98b"/>
+    <g transform="translate(0 20)">
+      <g fill="#4689ed"><rect x="98" y="460" width="90" height="123" rx="30"/></g><circle cx="143" cy="410" r="46" fill="#b8794f"/><path d="M98 405 Q102 360 143 363 Q184 366 188 406 Q166 385 144 388 Q119 386 98 405" fill="#26324a"/><circle cx="129" cy="411" r="4" fill="#18243a"/><circle cx="157" cy="411" r="4" fill="#18243a"/><path d="M129 433 Q143 445 157 433" fill="none" stroke="#743e39" stroke-width="4"/><text x="143" y="678" class="name">ANDI</text>
+      <g fill="#f17496"><rect x="244" y="460" width="90" height="123" rx="30"/></g><circle cx="289" cy="410" r="46" fill="#d99d72"/><path d="M243 405 Q247 361 289 363 Q330 366 335 407 Q312 386 290 388 Q264 386 243 405" fill="#4a2e36"/><circle cx="275" cy="411" r="4" fill="#18243a"/><circle cx="303" cy="411" r="4" fill="#18243a"/><path d="M275 433 Q289 445 303 433" fill="none" stroke="#743e39" stroke-width="4"/><text x="289" y="678" class="name">RINA</text>
+      <g fill="#55bd91"><rect x="390" y="460" width="90" height="123" rx="30"/></g><circle cx="435" cy="410" r="46" fill="#c98d67"/><path d="M389 405 Q393 361 435 363 Q476 366 481 407 Q458 386 436 388 Q410 386 389 405" fill="#342b39"/><circle cx="421" cy="411" r="4" fill="#18243a"/><circle cx="449" cy="411" r="4" fill="#18243a"/><path d="M421 433 Q435 445 449 433" fill="none" stroke="#743e39" stroke-width="4"/><text x="435" y="678" class="name">DIKA</text>
+      <g fill="#a37be5"><rect x="536" y="460" width="90" height="123" rx="30"/></g><circle cx="581" cy="410" r="46" fill="#a96e50"/><path d="M535 405 Q539 361 581 363 Q622 366 627 407 Q604 386 582 388 Q556 386 535 405" fill="#252c43"/><circle cx="567" cy="411" r="4" fill="#18243a"/><circle cx="595" cy="411" r="4" fill="#18243a"/><path d="M567 433 Q581 445 595 433" fill="none" stroke="#743e39" stroke-width="4"/><text x="581" y="678" class="name">BUDI</text>
+    </g>
+    <path d="M168 265 Q350 217 547 266 L532 359 Q350 376 185 345Z" fill="#fff" stroke="#e2bb72" stroke-width="3" filter="url(#shadow)"/>
+    <text x="358" y="292" text-anchor="middle" fill="#22364d" font-size="19" font-weight="700"><tspan x="358">“Kita tidak harus punya hobi yang sama.</tspan><tspan x="358" dy="28">Yang penting, kita saling menghargai.”</tspan></text>
+    <rect x="78" y="851" width="564" height="302" rx="28" fill="#fff" filter="url(#shadow)"/>
+    <text x="112" y="915" class="caption">
+      <tspan x="112">Rina mengingatkan mereka:</tspan>
+      <tspan x="112" dy="40">“Kita tidak harus punya hobi yang sama.</tspan>
+      <tspan x="112" dy="37">Yang penting, kita menikmati kegiatan</tspan>
+      <tspan x="112" dy="37">kita dan tidak merendahkan pilihan</tspan>
+      <tspan x="112" dy="37">orang lain.”</tspan>
+    </text>
+  </g>
+
+  <g class="scene s5">
+    <rect x="55" y="155" width="610" height="660" rx="30" fill="url(#ending)"/>
+    <circle cx="580" cy="219" r="43" fill="#ffcc5e"/>
+    <path d="M55 672 Q200 625 340 669 T665 659 V815 H55Z" fill="#9bd38a"/>
+    <g class="bob">
+      <circle cx="162" cy="426" r="39" fill="#b8794f"/><path d="M124 420 Q127 382 162 385 Q198 387 201 421 Q182 401 162 404 Q142 401 124 420" fill="#26324a"/><circle cx="150" cy="426" r="3" fill="#18243a"/><circle cx="174" cy="426" r="3" fill="#18243a"/><path d="M150 443 Q162 451 174 443" fill="none" stroke="#743e39" stroke-width="3"/><rect x="130" y="467" width="64" height="98" rx="24" fill="#4689ed"/><path d="M142 558 L138 620 M182 558 L186 620" stroke="#33466a" stroke-width="15" stroke-linecap="round"/><text x="162" y="649" class="name">ANDI</text>
+      <circle cx="296" cy="426" r="39" fill="#d99d72"/><path d="M258 420 Q261 382 296 385 Q332 387 335 421 Q316 401 296 404 Q276 401 258 420" fill="#4a2e36"/><circle cx="284" cy="426" r="3" fill="#18243a"/><circle cx="308" cy="426" r="3" fill="#18243a"/><path d="M284 443 Q296 451 308 443" fill="none" stroke="#743e39" stroke-width="3"/><rect x="264" y="467" width="64" height="98" rx="24" fill="#f17496"/><path d="M276 558 L272 620 M316 558 L320 620" stroke="#59617d" stroke-width="15" stroke-linecap="round"/><text x="296" y="649" class="name">RINA</text>
+      <circle cx="430" cy="426" r="39" fill="#c98d67"/><path d="M392 420 Q395 382 430 385 Q466 387 469 421 Q450 401 430 404 Q410 401 392 420" fill="#342b39"/><circle cx="418" cy="426" r="3" fill="#18243a"/><circle cx="442" cy="426" r="3" fill="#18243a"/><path d="M418 443 Q430 451 442 443" fill="none" stroke="#743e39" stroke-width="3"/><rect x="398" y="467" width="64" height="98" rx="24" fill="#55bd91"/><path d="M410 558 L406 620 M450 558 L454 620" stroke="#435a68" stroke-width="15" stroke-linecap="round"/><text x="430" y="649" class="name">DIKA</text>
+      <circle cx="564" cy="426" r="39" fill="#a96e50"/><path d="M526 420 Q529 382 564 385 Q600 387 603 421 Q584 401 564 404 Q544 401 526 420" fill="#252c43"/><circle cx="552" cy="426" r="3" fill="#18243a"/><circle cx="576" cy="426" r="3" fill="#18243a"/><path d="M552 443 Q564 451 576 443" fill="none" stroke="#743e39" stroke-width="3"/><rect x="532" y="467" width="64" height="98" rx="24" fill="#a37be5"/><path d="M544 558 L540 620 M584 558 L588 620" stroke="#42506b" stroke-width="15" stroke-linecap="round"/><text x="564" y="649" class="name">BUDI</text>
+    </g>
+    <circle class="bounce" cx="202" cy="596" r="21" fill="#fff" stroke="#26324a" stroke-width="3"/><path d="M189 583 L215 609 M215 583 L189 609" stroke="#26324a" stroke-width="3"/>
+    <g transform="rotate(-8 355 568)"><rect x="337" y="540" width="37" height="48" rx="3" fill="#fff" stroke="#cf5979" stroke-width="3"/><path d="M343 550 H367 M343 558 H367 M343 566 H363" stroke="#e9a1b5" stroke-width="2"/></g>
+    <g transform="rotate(-9 473 587)"><path d="M465 568 C452 566 453 582 462 588 C450 600 464 612 474 602 C484 612 498 600 486 588 C497 579 487 566 477 569 L474 576Z" fill="#d49347" stroke="#795332" stroke-width="3"/><path d="M474 576 L495 548" stroke="#795332" stroke-width="6" stroke-linecap="round"/></g>
+    <rect x="593" y="541" width="27" height="48" rx="5" fill="#202c43" stroke="#fff" stroke-width="3"/><rect x="597" y="547" width="19" height="33" rx="2" fill="#8bd8ef"/>
+    <path d="M180 268 Q353 217 541 267 L527 355 Q354 374 195 343Z" fill="#fff" stroke="#e2bb72" stroke-width="3" filter="url(#shadow)"/>
+    <text x="360" y="292" text-anchor="middle" fill="#22364d" font-size="19" font-weight="700"><tspan x="360">“Maaf, Rina. Menggambar juga seru!”</tspan><tspan x="360" dy="28">Mereka saling mendukung dan tertawa.</tspan></text>
+    <rect x="78" y="851" width="564" height="302" rx="28" fill="#fff" filter="url(#shadow)"/>
+    <text x="112" y="912" class="caption">
+      <tspan x="112">Andi mengangguk. “Benar juga. Maaf,</tspan>
+      <tspan x="112" dy="36">Rina. Menggambar juga bisa seru!”</tspan>
+      <tspan x="112" dy="46">Mereka bermain bersama, menggambar,</tspan>
+      <tspan x="112" dy="36">bermusik, dan mengabadikan momen.</tspan>
+      <tspan x="112" dy="49" font-weight="700" fill="#b37a17">Hobi boleh berbeda. Teman tetap akrab!</tspan>
+    </text>
+  </g>
+
+  <text x="360" y="1202" class="small">Putar animasi lagi untuk menonton ceritanya</text>
+</svg>
